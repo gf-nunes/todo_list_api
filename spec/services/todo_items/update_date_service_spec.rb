@@ -6,9 +6,8 @@ RSpec.describe TodoItems::UpdateDateService do
 
   describe "#call" do
     it "reajusta a data do dependente proporcionalmente (Exemplo do Desafio)" do
-      
       new_date = Date.parse("2025-10-25")
-      
+
       TodoItems::UpdateDateService.new(tarefa_a, { date: new_date }).call
 
       expect(tarefa_b.reload.date.to_s).to eq("2025-10-26")
