@@ -1,6 +1,6 @@
 # TODO List API
 
-Esta é uma API REST robusta desenvolvida em Ruby on Rails para a gestão de tarefas.
+Esta é uma API REST desenvolvida em Ruby on Rails para a gestão de tarefas.
 
 O projeto foi estruturado da seguinte forma:
 
